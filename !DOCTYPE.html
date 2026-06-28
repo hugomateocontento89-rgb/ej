@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sur de Moratín | Cocina Tradicional con Toque Moderno en Madrid</title>
+    <meta name="description" content="Descubre El Sur de Moratín en el Barrio de las Letras. Cocina tradicional española con un toque moderno en un ambiente rústico y sofisticado. ¡Reserva tu mesa!">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rest-dark': '#121212',
+                        'rest-wood': '#2C1B12',
+                        'rest-gold': '#D4AF37',
+                        'rest-cream': '#F9F6F0',
+                    },
+                    fontFamily: {
+                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        .bg-hero {
+            background-image: linear-gradient(rgba(18, 18, 18, 0.65), rgba(18, 18, 18, 0.85)), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80');
+        }
+        .bg-concept {
+            background-image: linear-gradient(rgba(18, 18, 18, 0.85), rgba(18, 18, 18, 0.85)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80');
+        }
+    </style>
+</head>
+<body class="bg-rest-cream text-rest-dark font-sans antialiased selection:bg-rest-gold selection:text-rest-dark">
+
+    <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-transparent py-4 md:py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+            <a href="#" class="text-rest-cream font-serif text-xl md:text-2xl font-bold tracking-wide">
+                El Sur de <span class="text-rest-gold">Moratín</span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 items-center text-sm font-medium tracking-wider text-rest-cream/90 uppercase">
+                <a href="#inicio" class="hover:text-rest-gold transition-colors">Inicio</a>
+                <a href="#concepto" class="hover:text-rest-gold transition-colors">El Restaurante</a>
+                <a href="#carta" class="hover:text-rest-gold transition-colors">La Carta</a>
+                <a href="#contacto" class="hover:text-rest-gold transition-colors">Contacto</a>
+                <a href="#contacto" class="bg-rest-gold text-rest-dark px-5 py-2.5 rounded-none font-semibold hover:bg-white transition-all shadow-md">Reservar Mesa</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-rest-cream focus:outline-none p-2" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-rest-dark border-t border-white/10 py-6 px-4 shadow-xl transition-all duration-300">
+            <nav class="flex flex-col space-y-4 text-center text-base font-medium tracking-wider text-rest-cream/90 uppercase">
+                <a href="#inicio" class="mobile-link py-2 hover:text-rest-gold">Inicio</a>
+                <a href="#concepto" class="mobile-link py-2 hover:text-rest-gold">El Restaurante</a>
+                <a href="#carta" class="mobile-link py-2 hover:text-rest-gold">La Carta</a>
+                <a href="#contacto" class="mobile-link py-2 hover:text-rest-gold">Contacto</a>
+                <a href="#contacto" class="mobile-link bg-rest-gold text-rest-dark py-3 font-semibold mt-2">Reservar Mesa</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="bg-hero bg-cover bg-center h-screen flex flex-col justify-center items-center text-center px-4 pt-16">
+        <span class="text-rest-gold font-medium tracking-widest text-xs md:text-sm uppercase mb-3">Barrio de las Letras, Madrid</span>
+        <h1 class="text-rest-cream font-serif text-4xl sm:text-5xl md:text-7xl font-bold max-w-4xl leading-tight mb-6">
+            Tradición renovada, sabor de siempre
+        </h1>
+        <p class="text-rest-cream/80 text-base md:text-xl max-w-xl font-light mb-8 balance">
+            Cocina tradicional española con un sutil guiño de vanguardia en un rincón acogedor de Madrid.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 w-full justify-center px-4 max-w-md sm:max-w-none">
+            <a href="#contacto" class="bg-rest-gold text-rest-dark px-8 py-4 font-semibold text-sm tracking-wider uppercase hover:bg-rest-cream transition-all shadow-lg text-center">
+                Reservar Mesa
+            </a>
+            <a href="#carta" class="border border-rest-cream/40 text-rest-cream px-8 py-4 font-semibold text-sm tracking-wider uppercase hover:bg-white/10 transition-all text-center backdrop-blur-sm">
+                Ver la Carta
+            </a>
+        </div>
+
+        <div class="absolute bottom-8 text-rest-cream/70 text-xs md:text-sm tracking-wide bg-black/30 px-4 py-2 backdrop-blur-sm border border-white/5">
+            <i class="fa-regular fa-clock text-rest-gold mr-2"></i>Horario de hoy: <span class="font-medium text-rest-cream">13:00 - 16:30 | 20:00 - 00:00</span>
+        </div>
+    </section>
+
+    <section id="concepto" class="py-20 md:py-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-6">
+            <div class="w-12 h-1 bg-rest-gold"></div>
+            <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-bold text-rest-dark leading-tight">
+                Donde las letras cobran sabor
+            </h2>
+            <p class="text-neutral-600 leading-relaxed text-base md:text-lg font-light">
+                En el histórico Barrio de las Letras de Madrid, **El Sur de Moratín** nace como un homenaje a la taberna castiza pero adaptada a la sofisticación contemporánea. Un espacio donde las vigas de madera vista y las paredes de ladrillo rústico conviven armónicamente con detalles de diseño moderno.
+            </p>
+            <p class="text-neutral-600 leading-relaxed text-base font-light">
+                Nuestra cocina respeta el producto de origen, rescatando recetas de nuestras abuelas para darles una textura, presentación y matices técnicos que sorprenden en cada bocado.
+            </p>
+        </div>
+        
+        <div class="lg:col-span-7 grid grid-cols-12 gap-4">
+            <div class="col-span-7">
+                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=600&q=80" alt="Detalle del plato" class="w-full h-64 md:h-80 object-cover shadow-lg grayscale-[10%] hover:grayscale-0 transition-all duration-500">
+            </div>
+            <div class="col-span-5 pt-8">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" alt="Ambiente rústico" class="w-full h-48 md:h-64 object-cover shadow-lg grayscale-[10%] hover:grayscale-0 transition-all duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section id="carta" class="bg-rest-dark text-rest-cream py-20 md:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <span class="text-rest-gold font-medium tracking-widest text-xs uppercase">Sugerencias del Chef</span>
+                <h2 class="font-serif text-3xl md:text-5xl font-bold">Nuestra Carta Destacada</h2>
+                <div class="w-16 h-0.5 bg-rest-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <div class="bg-white/[0.02] border border-white/5 flex flex-col group overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=500&q=80" alt="Rabo de Toro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-rest-gold text-rest-dark text-[10px] font-bold uppercase tracking-wider px-2 py-1">Especialidad</span>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold mb-2 group-hover:text-rest-gold transition-colors">Rabo de Toro Desmigado</h3>
+                            <p class="text-rest-cream/60 text-sm font-light leading-relaxed">
+                                Cocinado a fuego lento durante 36 horas sobre crema ligera de patata trufada y crujiente de boniato.
+                            </p>
+                        </div>
+                        <span class="text-rest-gold font-semibold text-lg font-serif">24,50€</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/[0.02] border border-white/5 flex flex-col group overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1562601579-599dec554e8e?auto=format&fit=crop&w=500&q=80" alt="Croquetas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold mb-2 group-hover:text-rest-gold transition-colors">Croquetas de Jamón Ibérico</h3>
+                            <p class="text-rest-cream/60 text-sm font-light leading-relaxed">
+                                Cremosas por dentro y extra crujientes por fuera con velo de tocino ibérico de bellota. (6 uds).
+                            </p>
+                        </div>
+                        <span class="text-rest-gold font-semibold text-lg font-serif">14,00€</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/[0.02] border border-white/5 flex flex-col group overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=500&q=80" alt="Pulpo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-3 right-3 bg-rest-gold text-rest-dark text-[10px] font-bold uppercase tracking-wider px-2 py-1">Nuevo</span>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold mb-2 group-hover:text-rest-gold transition-colors">Pulpo a la Brasa Moderno</h3>
+                            <p class="text-rest-cream/60 text-sm font-light leading-relaxed">
+                                Con emulsión de pimentón de la Vera, alioli de ajo negro y crujiente de arroz negro.
+                            </p>
+                        </div>
+                        <span class="text-rest-gold font-semibold text-lg font-serif">22,00€</span>
+                    </div>
+                </div>
+
+                <div class="bg-white/[0.02] border border-white/5 flex flex-col group overflow-hidden">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=500&q=80" alt="Torrija" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-semibold mb-2 group-hover:text-rest-gold transition-colors">Torrija de Brioche Caramelizada</h3>
+                            <p class="text-rest-cream/60 text-sm font-light leading-relaxed">
+                                Infusionada en leche de coco y canela, acompañada de helado artesanal de leche merengada.
+                            </p>
+                        </div>
+                        <span class="text-rest-gold font-semibold text-lg font-serif">8,50€</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-rest-cream/40 text-xs tracking-widest uppercase mb-4">¿Quieres ver más opciones?</p>
+                <a href="#" class="inline-flex items-center text-rest-gold border-b border-rest-gold/30 pb-1 font-medium hover:text-rest-cream hover:border-rest-cream transition-colors text-sm tracking-wider uppercase">
+                    Descargar Menú Completo (PDF) <i class="fa-solid fa-arrow-down text-xs ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            
+            <div class="lg:col-span-5 space-y-8">
+                <div>
+                    <span class="text-rest-gold font-medium tracking-widest text-xs uppercase block mb-2">Planifica tu Visita</span>
+                    <h2 class="font-serif text-3xl md:text-4xl font-bold text-rest-dark">Reservas y Ubicación</h2>
+                    <div class="w-12 h-1 bg-rest-gold mt-4"></div>
+                </div>
+
+                <div class="space-y-3 bg-white p-6 shadow-sm border border-neutral-100">
+                    <h3 class="font-serif text-lg font-semibold border-b border-neutral-100 pb-2 flex items-center">
+                        <i class="fa-regular fa-clock text-rest-gold mr-3"></i> Horarios de Apertura
+                    </h3>
+                    <div class="flex justify-between text-sm text-neutral-600 font-light">
+                        <span>Martes a Sábado</span>
+                        <span class="font-medium text-rest-dark">13:00 - 16:30 | 20:00 - 00:00</span>
+                    </div>
+                    <div class="flex justify-between text-sm text-neutral-600 font-light">
+                        <span>Domingo</span>
+                        <span class="font-medium text-rest-dark">13:00 - 17:00</span>
+                    </div>
+                    <div class="flex justify-between text-sm text-neutral-400 font-light">
+                        <span>Lunes</span>
+                        <span class="italic">Cerrado por descanso</span>
+                    </div>
+                </div>
+
+                <div class="space-y-4 text-sm text-neutral-600 font-light">
+                    <div class="flex items-start">
+                        <i class="fa-solid fa-location-dot text-rest-gold w-5 mt-1 text-base"></i>
+                        <p class="ml-3">Calle de Moratín, 15, Centro, <br><span class="font-medium text-rest-dark">28014 Madrid (Barrio de las Letras)</span></p>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-phone text-rest-gold w-5 text-base"></i>
+                        <a href="tel:+34910000000" class="ml-3 hover:text-rest-gold transition-colors font-medium text-rest-dark">+34 910 00 00 00</a>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-envelope text-rest-gold w-5 text-base"></i>
+                        <a href="mailto:reservas@elsurdemoratin.com" class="ml-3 hover:text-rest-gold transition-colors">reservas@elsurdemoratin.com</a>
+                    </div>
+                </div>
+
+                <div class="pt-2">
+                    <a href="tel:+34910000000" class="w-full inline-block bg-rest-dark text-rest-cream text-center py-4 font-semibold text-sm tracking-wider uppercase hover:bg-rest-gold hover:text-rest-dark transition-all shadow-md">
+                        <i class="fa-solid fa-phone mr-2"></i> Reservar por Teléfono
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 w-full h-[350px] md:h-[480px] shadow-md border-4 border-white overflow-hidden relative">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.765476319119!2d-3.6983056!3d40.414013!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd42262d4999f89d%3A0x2a19754f9a46f25d!2sCalle%20de%20Morat%C3%ADn%2C%2028014%20Madrid!5e0!3m2!1ses!2ses!4v1700000000000!5m2!1ses!2ses" 
+                    class="absolute top-0 left-0 w-full h-full border-0 grayscale-[30%] contrast-[110%]" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-rest-dark text-rest-cream/60 text-xs md:text-sm border-t border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-serif text-lg font-bold text-rest-cream tracking-wide">El Sur de Moratín</p>
+                <p class="text-[11px] mt-1 font-light text-rest-cream/40">© 2026 Todos los derechos reservados.</p>
+            </div>
+
+            <div class="flex space-x-6 text-lg">
+                <a href="#" class="text-rest-cream/60 hover:text-rest-gold transition-colors" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-rest-cream/60 hover:text-rest-gold transition-colors" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-rest-cream/60 hover:text-rest-gold transition-colors" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[11px] font-light">
+                <a href="#" class="hover:text-rest-cream transition-colors">Aviso Legal</a>
+                <a href="#" class="hover:text-rest-cream transition-colors">Política de Privacidad</a>
+                <a href="#" class="hover:text-rest-cream transition-colors">Política de Cookies</a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/34600000000?text=Hola!%20Me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20El%20Sur%20de%20Morat%C3%ADn." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all duration-200 group"
+       aria-label="Reservar por WhatsApp">
+        <i class="fa-brands fa-whatsapp text-2xl md:text-3xl"></i>
+        <span class="absolute right-full mr-3 bg-rest-dark text-rest-cream text-xs font-medium tracking-wide uppercase px-3 py-1.5 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none shadow-md border border-white/10 hidden md:inline-block">
+            Reserva por WhatsApp
+        </span>
+    </a>
+
+    <script>
+        // 1. Cambio de diseño/color del Navbar al hacer scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.remove('bg-transparent', 'py-4', 'md:py-6');
+                navbar.classList.add('bg-rest-dark/95', 'py-3', 'md:py-4', 'shadow-lg', 'backdrop-blur-md');
+            } else {
+                navbar.classList.remove('bg-rest-dark/95', 'py-3', 'md:py-4', 'shadow-lg', 'backdrop-blur-md');
+                navbar.classList.add('bg-transparent', 'py-4', 'md:py-6');
+            }
+        });
+
+        // 2. Menú Hamburguesa Móvil Fluido
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Cambia el icono de hamburguesa a una 'X' al abrir
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        // Cierra el menú móvil al hacer clic en cualquier enlace interno
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+</html>
